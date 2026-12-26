@@ -11,7 +11,7 @@ terraform {
   # Configure this S3 backend before running Terraform.
   # Create the bucket manually first; see README.md.
   backend "s3" {
-    bucket       = "REPLACE_WITH_YOUR_UNIQUE_TF_STATE_BUCKET"
+    bucket       = "terraform-tfstate-bucket-2612"
     key          = "ec2-demo/terraform.tfstate"
     region       = "ap-south-1"
     encrypt      = true
