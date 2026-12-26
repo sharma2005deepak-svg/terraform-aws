@@ -8,7 +8,7 @@ terraform {
     }
   }
 
-  # Configure this S3 backend before running Terraform.
+  # Configure this S3 backend before running Terraform ec2.
   # Create the bucket manually first; see README.md.
   backend "s3" {
     bucket       = "terraform-tfstate-bucket-2612"
