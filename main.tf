@@ -69,7 +69,7 @@ resource "aws_instance" "web" {
     <html>
       <head><title>Terraform + GitHub Actions</title></head>
       <body style="font-family:Arial;text-align:center;margin-top:80px">
-        <h1>EC2 created successfully!</h1>
+        <h1>EC2 created successfully by deepak</h1>
         <p>Provisioned using Terraform and GitHub Actions.</p>
       </body>
     </html>
